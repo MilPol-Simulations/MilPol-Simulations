@@ -93,3 +93,45 @@ nav.mp-nav .mp-links a{padding:13px 16px!important;font-size:14px!important}
     }
   }
 }
+
+
+/* Free Downloads — release-driven cards, matching the current MilPol application shell. */
+.mp-downloads{max-width:1180px}
+.mp-downloads-hero{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;padding:22px 0 34px;border-bottom:1px solid #343c34}
+.mp-downloads-hero h1{font-size:clamp(42px,7vw,76px);margin:14px 0}
+.mp-downloads-note{color:#d99a64;font-size:.9rem;margin:16px 0 0}
+.mp-downloads-language{display:flex;align-items:center;gap:6px;flex-wrap:wrap;white-space:nowrap;color:#aeb8ad;font-size:.78rem}
+.mp-downloads-language button{background:#111713!important;border:1px solid #455044!important;color:#cbd2c7!important;padding:8px 10px!important;font-size:.78rem}
+.mp-downloads-language button.is-active{background:#bd7944!important;border-color:#bd7944!important;color:#10110f!important}
+.mp-downloads-section{padding:28px 0 20px}
+.mp-downloads-toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:22px}
+.mp-downloads-search{display:block;flex:1;max-width:520px}
+.mp-downloads-search input{width:100%;padding:13px 15px;background:#0b100d;color:#f1f1ed;border:1px solid #465345;border-radius:6px}
+.mp-downloads-prerelease{display:flex;align-items:center;gap:9px;color:#bdc7bb;font-size:.86rem}
+.mp-downloads-prerelease input{accent-color:#bd7944;width:16px;height:16px}
+.mp-downloads-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.mp-download-card{min-width:0;background:linear-gradient(145deg,#151c17,#0d120f);border:1px solid #394538;border-radius:10px;padding:22px;position:relative;overflow:hidden}
+.mp-download-card:before{content:"";position:absolute;inset:0 0 auto;height:3px;background:#bd7944}
+.mp-download-card-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.mp-download-tag{font-size:.68rem;font-weight:900;letter-spacing:.13em;color:#e2a36e}
+.mp-download-version{font-size:.78rem;color:#aeb8ad;border:1px solid #394538;padding:4px 8px;border-radius:4px}
+.mp-download-card h2{font-size:1.55rem;line-height:1.1;margin:0 0 12px;overflow-wrap:anywhere}
+.mp-download-meta{display:flex;flex-wrap:wrap;gap:12px;color:#9fa99d;font-size:.76rem}
+.mp-download-meta a,.mp-downloads-footer-link a,.mp-downloads-secondary-link{color:#e2a36e;text-decoration:underline;text-underline-offset:3px}
+.mp-download-description{white-space:pre-wrap;color:#b9c3b7;font-size:.9rem;line-height:1.6;margin:18px 0}
+.mp-download-assets{margin-top:22px;border-top:1px solid #354034;padding-top:14px}
+.mp-download-assets-heading{display:flex;justify-content:space-between;color:#e0e5dc;font-size:.72rem;font-weight:900;letter-spacing:.14em;margin-bottom:10px}
+.mp-download-assets-heading span{color:#d99a64}
+.mp-download-asset{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid #293229}
+.mp-download-file{display:flex;flex-direction:column;gap:3px;min-width:0}
+.mp-download-file strong{font-size:.86rem;overflow-wrap:anywhere}
+.mp-download-file span{font-size:.72rem;color:#8f9b8e}
+.mp-download-button{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;background:#bd7944;color:#10110f;text-decoration:none;font-weight:900;font-size:.72rem;letter-spacing:.06em;padding:9px 12px;border-radius:4px}
+.mp-download-button:hover{background:#e2a36e}
+.mp-downloads-state{padding:42px 26px;text-align:center;background:#101612;border:1px solid #354137;border-radius:10px;color:#b9c3b7}
+.mp-downloads-state h2{font-size:1.65rem;color:#eef0e9;margin:0 0 10px}
+.mp-downloads-state p{margin:8px 0 18px}
+.mp-downloads-state button{margin-top:8px}
+.mp-downloads-footer-link{padding:16px 0 5px;text-align:right;font-size:.83rem}
+.mp-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:700px){.mp-downloads-hero{align-items:flex-start;flex-direction:column}.mp-downloads-toolbar{align-items:stretch;flex-direction:column}.mp-downloads-search{max-width:none}.mp-downloads-prerelease{padding:4px 0}.mp-download-card{padding:18px}.mp-download-asset{align-items:flex-start}.mp-download-button{padding:8px 10px}}
